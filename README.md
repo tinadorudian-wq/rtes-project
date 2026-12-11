@@ -112,3 +112,12 @@ rtes-project/
 - تعریف حالت‌های عملیاتی سیستم
 - طراحی اولیه نمودار FSM
 - تعریف رابط‌های سخت‌افزاری شبیه‌سازی‌شده
+
+## ۹. کامپایل و اجرای شبیه‌سازی
+
+برای کامپایل پروژه به کامپایلر GCC نیاز است.
+
+دستور کامپایل:
+
+```bash
+gcc -std=c11 -Wall -Wextra -Werror main.c src/traffic_light.c src/sensors.c src/scheduler.c -o traffic_light_sim
